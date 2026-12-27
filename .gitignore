@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+data/source/
+data/processed/
+
+# Original and raw datasets
+data/source/
+data/mysql_import/
+data/source_dataset.zip
+
+# User-level and cleaned order records
+data/cleaned_since_launch.csv
+data/experiment_user_level.csv
