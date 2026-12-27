@@ -1,3 +1,4 @@
+
 __pycache__/
 *.py[cod]
 .venv/
@@ -5,14 +6,26 @@ venv/
 .env
 .streamlit/secrets.toml
 .DS_Store
-data/source/
-data/processed/
 
-# Original and raw datasets
+# Raw source datasets
 data/source/
 data/mysql_import/
 data/source_dataset.zip
 
-# User-level and cleaned order records
+# Processed individual-level data - keep private
 data/cleaned_since_launch.csv
 data/experiment_user_level.csv
+
+# Temporary processed data
+data/processed/
+
+# Keep aggregate dashboard and analysis CSVs tracked
+!data/dashboard_summary.csv
+!data/city_hour_band_margin.csv
+!data/city_net_gmv.csv
+!data/city_night_margin.csv
+!data/data_quality_audit.csv
+!data/experiment_group_summary.csv
+!data/experiment_metric_tests.csv
+!data/weekly_experiment.csv
+!data/stores.csv
